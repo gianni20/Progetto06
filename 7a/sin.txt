@@ -1,0 +1,5 @@
+=== RIEPILOGO ESPERIMENTO 7.a ===
+Edificio A | Ping RTT medio:  13.05 ms | HTTP medio:  41.78 ms (std:  8.70, min:  37.59, max: 109.96) | Overhead HTTP: +28.73 ms
+Edificio B | Ping RTT medio:  19.39 ms | HTTP medio:  51.90 ms (std:  7.15, min:  49.57, max: 113.57) | Overhead HTTP: +32.51 ms
+Edificio C | Ping RTT medio: 119.69 ms | HTTP medio: 255.32 ms (std: 17.96, min: 250.51, max: 403.60) | Overhead HTTP: +135.63 ms
+=================================
