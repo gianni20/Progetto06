@@ -8,8 +8,9 @@ from buffer_link import BufferLink
 import csv
 import glob
 import os
+import shlex
 
-PERCORSO_PY = '/home/gianni/.conda/envs/cn/bin/python'
+PERCORSO_PY = os.environ.get('PERCORSO_PY', 'python3')
 
 
 class MyTopology(Topo):
@@ -105,7 +106,8 @@ def topology():
     info(c0.cmd('curl -X POST -d \'{"gateway":"200.0.0.9"}\' http://localhost:8080/router/0000000000000004'))
     
     # collector start
-    info(net.get('collector').cmd(PERCORSO_PY + ' collector.py > collector.log 2>&1 &'))
+    info(net.get('collector').cmd(
+        f'{shlex.quote(PERCORSO_PY)} collector.py > collector.log 2>&1 &'))
     info('*** Running CLI\n')
     CLI(net)
 
